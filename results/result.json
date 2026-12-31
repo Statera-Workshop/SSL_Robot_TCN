@@ -1,0 +1,17 @@
+{
+ "name": "sslb_tcn",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "probe not below random-init error",
+ "metric": "clip-probe test MSE (speed, yaw rate; std units)",
+ "value": 0.7101,
+ "chance": 0.6285,
+ "first10_loss": 0.00212,
+ "last10_loss": 0.0001,
+ "gpu_h": 0.03,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 15:34",
+ "notes": "TCN (Sermanet et al. 2018), single-view: triplet loss (margin 0.2, normalised features) - anchor clip, positive clip shifted by 1 frame, negative clip >= 8 frames away in the same sequence; 4000 steps x 32 clips; probe 1333 / 640 clips; seed 777"
+}
